@@ -14,4 +14,8 @@ const getStockStatus = (stock) => {
         return "In Stock";
     }
 };
+console.log(getStockStatus(0));
+console.log(getStockStatus(3));
+console.log(getStockStatus(12));
+console.log(getStockStatus(50));
 //# sourceMappingURL=inventoryStatus.js.map
